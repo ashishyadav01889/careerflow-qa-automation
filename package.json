@@ -1,0 +1,18 @@
+{
+  "name": "careerflow-qa-automation",
+  "version": "1.0.0",
+  "description": "Playwright E2E test suite for Careerflow.ai — Page Object Model",
+  "scripts": {
+    "test":        "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug":  "playwright test --debug",
+    "test:chrome": "playwright test --project=Chromium",
+    "report":      "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
